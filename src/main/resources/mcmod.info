@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "soundrepeatfix",
+    "name": "Sound Repeat Fix",
+    "description": "Fixes MC-35714 / MC-96204: opening and closing a GUI no longer replays the last played sound.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["Yuno"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
